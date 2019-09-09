@@ -51,6 +51,3 @@ amit.lzkpa@gmail.com
 
 # Special requirements
 A room which is accessible to those with motor skill impairments - a room which is accessible with both stairs and lift.
-
-# Project logo URL
-![Open Source Design](https://aws1.discourse-cdn.com/standard17/uploads/opensourcedesign/original/1X/8cd739a58030a4afeb37abf872f5ffd3319bbc63.png)
