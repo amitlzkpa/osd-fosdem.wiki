@@ -2,11 +2,9 @@
 Open Source Design
 
 # Elaborate description of proposed devroom (including possible topics)
-Open Source Design is a community of designers and developers advocating more open, human-centered and participatory design processes within free and open source software. We understand “design” in a broad sense, and our community includes interaction designers, content experts, design researchers, architects, information architects, graphic designers, usability and user experience professionals, and of course software developers. What we all share is the conviction that engaging users in the process of developing software results in better software.
+Open Source Design is a community of designers and developers advocating more open, human-centered and participatory design processes within free and open source software. We understand “design” in a broad sense, and our community includes interaction designers, content experts, design researchers, architects, graphic designers, usability and user experience professionals, and of course software developers. What we all share is the conviction that engaging users in the process of developing software results in better software.
 
-The goal with our devroom is to showcase design work done within free and open source projects, and strengthen the connections between designers involved in FOSS. We dedicate an hour to project pitches, so that projects looking for design contributions can introduce themselves and establish contact with designers eager to help.
-
-Our booth will be running a “design clinic”, an informal one-to-one set up where you can sit down with a designer to talk about your FOSS project, ask questions and seek advice on diverse aspects of design, from usability testing to typography. Our volunteer designers have a mix of skills and experience, both in commercial and FOSS projects.
+The goal with our devroom is to showcase design work done within free and open source projects, and strengthen the connections between designers involved in FOSS. We dedicate an hour to project pitches, so that projects looking for design contributions can introduce themselves and establish contact with designers eager to help. It will be an opportunity for developers and designers to ask questions and maybe seek advice on diverse aspects of design - from usability testing to typography - to an audience of designers who have a mix of skills and experience both in commercial and FOSS projects.
 
 Examples of past talks
 - [Component-based Design System and Development](https://archive.fosdem.org/2019/schedule/event/component_based_design_system/)
@@ -16,25 +14,12 @@ Examples of past talks
 
 
 # Why does it fit FOSDEM?
-Open Source Design has been present at FOSDEM since 2015, when we organised our first devroom. Our main purpose is advocating human-centered design within FOSS. Our devrooms have been well attended, and we have seen strong demand for design contributions. The design clinic last year gave us the opportunity to engage more actively with projects, and created opportunities for stable and long-term collaborations between designers and FOSS projects. We would like to repeat the activity in 2020.
+Open Source Design has been present at FOSDEM since 2015, when we organised our first devroom. Our main purpose is advocating human-centered design within FOSS. Our devrooms have been well attended, and we have seen strong demand for design contributions. The design clinic last year gave us the opportunity to engage more actively with projects, and created opportunities for stable and long-term collaborations between designers and FOSS projects.
 
 # Preferred slot
-Both days
+Full day
 
 # Primary contact
-## First name
-Belén
-
-## Last name
-Barros Pena
-
-## Email
-core@opensourcedesign.net
-
-## Submitter's affinity to the topic of the devroom
-__TODO__
-
-# Secondary contact
 ## First name
 Amit
 
@@ -44,8 +29,23 @@ Nambiar
 ## Email
 amit.lzkpa@gmail.com
 
+## Submitter's affinity to the topic of the devroom
+A designer/developer who is a member of the community and attended the devroom last year.
+
+# Secondary contact
+## First name
+__TODO__
+
+## Last name
+__TODO__
+
+## Email
+__TODO__
+
 # Relevant URLs
+- [Website](https://opensourcedesign.net/)
 - [Discourse Forum](http://opensourcedesign.net/)
+- [Github](https://github.com/opensourcedesign)
 - [FOSDEM 2019](https://archive.fosdem.org/2019/schedule/track/open_source_design/)
 - [FOSDEM 2018](https://archive.fosdem.org/2018/schedule/track/open_source_design/)
 
