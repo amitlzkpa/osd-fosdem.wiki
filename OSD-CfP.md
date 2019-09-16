@@ -34,13 +34,13 @@ A designer/developer who is a member of the community and attended the devroom l
 
 # Secondary contact
 ## First name
-__TODO__
+Bernard
 
 ## Last name
-__TODO__
+Tyers
 
 ## Email
-__TODO__
+bernard@ei8fdb.org
 
 # Relevant URLs
 - [Website](https://opensourcedesign.net/)
