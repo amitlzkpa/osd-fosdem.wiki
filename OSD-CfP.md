@@ -36,7 +36,7 @@ Submission format
 20-minute presentations
 
 Submission deadline
-1st December 2018
+1st December 2019
 
 How to submit
 All submissions are made in the Pentabarf event planning tool 4 at [https://penta.fosdem.org/submission/FOSDEM20/](https://penta.fosdem.org/submission/FOSDEM20/)
