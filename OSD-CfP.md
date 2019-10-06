@@ -1,8 +1,8 @@
 [FOSDEM](https://fosdem.org) is the Free and Open source Software Developers’ European Meeting, a free and non-commercial two-day weekend event that offers all open source contributors a place to meet, share ideas, learn and collaborate.
 
-After successful 5 successful years we will host another design devroom at FOSDEM 2020!
+After 5 successful years we will host another design devroom at FOSDEM 2020!
 
-The Open Source Design devroom will take place on *Saturday, February 1st*, at *Université Libre Brussels*.
+The Open Source Design devroom will take place on *Sunday, February 1st*, at *Université Libre Brussels*.
 
 The exact room will be confirmed in the coming months.
 
@@ -43,9 +43,20 @@ All submissions are made in the Pentabarf event planning tool 4 at [https://pent
 
 When submitting your talk in Pentabarf, when asked for the ‘Track’, you must select the ‘Open source design devroom’.
 
-If you already have a Pentabarf account from a previous year, *please reuse it*: create an account if, and only if, you don’t have one from a previous year.
+If you already have a Pentabarf account from a previous year, *please reuse it*: create an account only if you don’t have one from a previous year.
 
 If you have any issues with Pentabarf, do not despair: contact [amit.lzkpa@gmail.com](amit.lzkpa@gmail.com)
 
-Who co-ordinates Open Source Design devroom
-The Open Source Design Devroom is co-ordinated by the [Open Source Design community](https://opensourcedesign.net)
+The Open Source Design Devroom is co-ordinated by the Open Source Design community.
+Check out the links below to learn more about us
+- [Website](https://opensourcedesign.net/)
+- [Discourse Forum](http://opensourcedesign.net/)
+- [Github](https://github.com/opensourcedesign)
+- [FOSDEM 2019](https://archive.fosdem.org/2019/schedule/track/open_source_design/)
+- [FOSDEM 2018](https://archive.fosdem.org/2018/schedule/track/open_source_design/)
+
+Examples of past talks
+- [Component-based Design System and Development](https://archive.fosdem.org/2019/schedule/event/component_based_design_system/)
+- [UX at Tor](https://archive.fosdem.org/2019/schedule/event/ux_at_tor/)
+- [Breaking Down Language Barriers](https://archive.fosdem.org/2019/schedule/event/localizing/)
+- [The real cost of not doing user research](https://archive.fosdem.org/2019/schedule/event/cost_of_not_doing_user_research/)
