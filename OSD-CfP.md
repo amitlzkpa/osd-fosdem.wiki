@@ -31,14 +31,12 @@ The talks in the Open Source Design devroom will be audio and video recorded, an
 
 By submitting a proposal you consent to be recorded and agree to license the content of your talk under a Creative Commons (CC-BY) license.
 
-What and how to submit
-Submission format
-20-minute presentations
+## What and how to submit
+Submission format: 20-minute presentations
 
-Submission deadline
-1st December 2019
+Submission deadline: 1st December 2019
 
-How to submit
+## How to submit
 All submissions are made in the Pentabarf event planning tool 4 at [https://penta.fosdem.org/submission/FOSDEM20/](https://penta.fosdem.org/submission/FOSDEM20/)
 
 When submitting your talk in Pentabarf, when asked for the ‘Track’, you must select the ‘Open source design devroom’.
@@ -47,6 +45,7 @@ If you already have a Pentabarf account from a previous year, *please reuse it*:
 
 If you have any issues with Pentabarf, do not despair: contact [amit.lzkpa@gmail.com](amit.lzkpa@gmail.com)
 
+## Open Source Design
 The Open Source Design Devroom is co-ordinated by the Open Source Design community.
 Check out the links below to learn more about us
 - [Website](https://opensourcedesign.net/)
