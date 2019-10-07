@@ -2,7 +2,7 @@
 
 After 5 successful years we will host another design devroom at FOSDEM 2020!
 
-The Open Source Design devroom will take place on _Sunday, February 2nd_, at *Université Libre Brussels*.
+The Open Source Design devroom will take place on __Sunday, February 2nd__, at *Université Libre Brussels*.
 
 The exact room will be confirmed in the coming months.
 
