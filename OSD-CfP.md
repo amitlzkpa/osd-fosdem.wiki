@@ -2,7 +2,7 @@
 
 After 5 successful years we will host another design devroom at FOSDEM 2020!
 
-The Open Source Design devroom will take place on *Sunday, February 1st*, at *Université Libre Brussels*.
+The Open Source Design devroom will take place on _Sunday, February 2nd_, at *Université Libre Brussels*.
 
 The exact room will be confirmed in the coming months.
 
@@ -16,12 +16,12 @@ Designers and developers working with designers (or on a design-minded project) 
 
 Possible topics include:
 
-FOSS design tools
-Unique challenges that open source brings
-Design techniques and deliverables
-Design/engineering collaboration approaches
-User engagement and design research activities
-Project case studies
+- FOSS design tools
+- Unique challenges that open source brings
+- Design techniques and deliverables
+- Design/engineering collaboration approaches
+- User engagement and design research activities
+- Project case studies
 In the past we’ve had talks about getting designers involved in open source, accessibility in open source, application design and development, beyond logos, architectural font digitisation and design and lots more.
 
 If you’re interested in seeing all previous talks, have a look at the schedule, and videos for previous years (links below).
