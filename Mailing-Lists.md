@@ -3,9 +3,6 @@ The Guardian Project List guardian-dev@lists.mayfirst.org
 Liberation Tech liberationtech@lists.stanford.edu
 Gimp UX List gimp-gui-list@gnome.org
 VLC Developers for Android android@videolan.org
-GNOME Design community
-ADIUM
-UK Government Design and research lists <unfortunately they’re closed lists :( >
 Whisper Systems (Signal and TextSecure developers) whispersystems@lists.riseup.net
 BCS-HCI (BCS-HCI@jiscmail.ac.uk)
 LibreOffice design (design@global.libreoffice.org)
