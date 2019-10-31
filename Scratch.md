@@ -28,3 +28,5 @@ https://github.com/opensourcedesign/events/issues/22#issuecomment-165094522
 OS Intro Slides
 https://shaunagm.github.io/personal/pycon2015.html#/
 
+List of Academic Research on Usability in FOSS
+https://github.com/victoria-bondarchuk/List-of-Academic-Research-on-Usability-in-FOSS
