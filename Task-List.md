@@ -1,13 +1,13 @@
-- [x] Submit [**proposal**](https://submission.fosdem.org/devroom.php) for Developer Room on Fosdem.org | [example](https://github.com/opensourcedesign/events/issues/41#issuecomment-241662291) | [Deadline](https://submission.fosdem.org/devroom.php): 20 September
+- [ ] Submit [**proposal**](https://submission.fosdem.org/devroom.php) for Developer Room on Fosdem.org | [example](https://github.com/opensourcedesign/events/issues/41#issuecomment-241662291) | [Deadline](https://submission.fosdem.org/devroom.php): 20 September
 - [ ] Submit proposal for Stand on Fosdem.org #52 | [Deadline](https://www.fosdem.org/2018/news/2017-09-03-call-for-participation/): 3 November
-- [x] See accepted developer rooms **announcement** on Fosdem.org | [example](https://INSERT-LINK) | Deadline: 2 October
-- [x] Create Fosdem 2018 [**event**](https://INSERT-GITHUB-LINK) on opensourcedesign.net | [example](http://opensourcedesign.net/events/2016/01/30/fosdem-2016) | Deadline: 16 October (Create event as soon as devroom is accepted)
-- [x] Create Fosdem 2018 Call for Participation [**article**](https://INSERT-GITHIB-LINK) on opensourcedesign.net | [example](http://opensourcedesign.net/events/2016/01/30/opensourcedesign-fosdem-2016) |  Deadline: 16 October (Or as soon as devroom is accepted)
+- [ ] See accepted developer rooms **announcement** on Fosdem.org | [example](https://INSERT-LINK) | Deadline: 2 October
+- [ ] Create Fosdem 2018 [**event**](https://INSERT-GITHUB-LINK) on opensourcedesign.net | [example](http://opensourcedesign.net/events/2016/01/30/fosdem-2016) | Deadline: 16 October (Create event as soon as devroom is accepted)
+- [ ] Create Fosdem 2018 Call for Participation [**article**](https://INSERT-GITHIB-LINK) on opensourcedesign.net | [example](http://opensourcedesign.net/events/2016/01/30/opensourcedesign-fosdem-2016) |  Deadline: 16 October (Or as soon as devroom is accepted)
   - [ ] Fix the dates for the track when they are announced
-- [x] Manage the Fosdem 2018 [Call for Participation](https://INSERT-GITHIB-LINK) step on Fosdem.org | Deadline: 16 October (or earlier)
-- [x] **Promote** the Call for Participation on Twitter and [OS](https://github.com/opensourcedesign/events/issues/22#issuecomment-158799947) [mailinglists](https://github.com/opensourcedesign/events/issues/22#issuecomment-159428347) | [example](https://twitter.com/belenpena/status/658997539757268992) | Deadline: 16 October (Or as soon as devroom is accepted)
+- [ ] Manage the Fosdem 2018 [Call for Participation](https://INSERT-GITHIB-LINK) step on Fosdem.org | Deadline: 16 October (or earlier)
+- [ ] **Promote** the Call for Participation on Twitter and [OS](https://github.com/opensourcedesign/events/issues/22#issuecomment-158799947) [mailinglists](https://github.com/opensourcedesign/events/issues/22#issuecomment-159428347) | [example](https://twitter.com/belenpena/status/658997539757268992) | Deadline: 16 October (Or as soon as devroom is accepted)
 - [ ] [**Brainstorm**](https://github.com/opensourcedesign/events/issues/45) on talks | [example](https://github.com/opensourcedesign/events/issues/30) | Deadline: 15 December (Or as soon as devroom is accepted)
-- [x] Create the session proposals **review spreadsheet** | [example](https://docs.google.com/spreadsheets/d/1bj906jUu57e5fy6TokLcGv_GUL6CmgRbe6SEsTipy7Y/edit#gid=0) | Deadline: 15 December (Or as soon as devroom is accepted)
+- [ ] Create the session proposals **review spreadsheet** | [example](https://docs.google.com/spreadsheets/d/1bj906jUu57e5fy6TokLcGv_GUL6CmgRbe6SEsTipy7Y/edit#gid=0) | Deadline: 15 December (Or as soon as devroom is accepted)
 - [ ] Send **review mail** to community members on mailinglist | [mail](https://github.com/opensourcedesign/events/issues/22#issuecomment-163378167): Session proposals for review - Open Source Design devroom | Deadline:  15 December (or earlier)
 - [ ] The acceptance / rejection **notifications** to speakers via pentabarf | Deadline: 15 December (or earlier)
 - [ ] Publish developer rooms **complete schedules** on Fosdem.org | [example](https://archive.fosdem.org/2016/schedule/track/open_source_design/) | Deadline: 15 December (or earlier)
