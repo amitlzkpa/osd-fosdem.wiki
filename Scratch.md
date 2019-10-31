@@ -18,3 +18,13 @@ https://github.com/FOSDEM/website/blob/master/content/devrooms-cfp.yaml
 OSD CfP Mailing List
 https://lists.fosdem.org/pipermail/fosdem/2019q4/002896.html
 
+Evlica's awesome lists
+https://github.com/opensourcedesign/events/issues/30#issuecomment-168986505
+https://github.com/opensourcedesign/events/issues/41#issuecomment-242132275
+
+Tentative schedule:
+https://github.com/opensourcedesign/events/issues/22#issuecomment-165094522
+
+OS Intro Slides
+https://shaunagm.github.io/personal/pycon2015.html#/
+
