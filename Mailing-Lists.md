@@ -1,8 +1,8 @@
 | Group                                                       | Email                                   | Sent?        |
 | :-------------                                              | :----------:                            | -----------: |
-| Tor UX List                                                 | ux@lists.torproject.org                 | - [x]        |
-| The Guardian Project List                                   | guardian-dev@lists.mayfirst.org         | - [ ]        |
-| Liberation Tech                                             | liberationtech@lists.stanford.edu       | [ ]          |
+| Tor UX List                                                 | ux@lists.torproject.org                 | &#9744;      |
+| The Guardian Project List                                   | guardian-dev@lists.mayfirst.org         | &#9744;      |
+| Liberation Tech                                             | liberationtech@lists.stanford.edu       | &#9744;      |
 | Gimp UX List                                                | gimp-gui-list@gnome.org                 | [ ]          |
 | VLC Developers for Android                                  | android@videolan.org                    | [ ]          |
 | Whisper Systems (Signal and TextSecure developers)          | whispersystems@lists.riseup.net         | [ ]          |
