@@ -1,6 +1,6 @@
 | Group                                                       | Email                                   | Sent?        |
 | :-------------                                              | :----------:                            | -----------: |
-| Tor UX List                                                 | ux@lists.torproject.org                 | [ ]          |
+| Tor UX List                                                 | ux@lists.torproject.org                 | [x]          |
 | The Guardian Project List                                   | guardian-dev@lists.mayfirst.org         | [ ]          |
 | Liberation Tech                                             | liberationtech@lists.stanford.edu       | [ ]          |
 | Gimp UX List                                                | gimp-gui-list@gnome.org                 | [ ]          |
