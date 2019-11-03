@@ -11,7 +11,7 @@
 | Firefox OS development                                      | dev-fxos@lists.mozilla.org              | &#9744;      |
 | OpenITP UX                                                  | ux@lists.openitp.org                    | &#9744;      |
 | London IA                                                   | london-ia@yahoogroups.com               | &#9744;      |
-|    |    | &#9744;      |
+| UK government digital public services design and research lists |    | Unfortunately not public :(    |
 |    |    | &#9744;      |
 |    |    | &#9744;      |
 |    |    | &#9744;      |
