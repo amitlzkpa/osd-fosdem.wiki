@@ -15,7 +15,7 @@
 | Gnome desktop dev list   | https://mail.gnome.org/mailman/listinfo/desktop-devel-list   | &#9744;      |
 | GIMP dev list   | https://mail.gnome.org/mailman/listinfo/gimp-gui-list   | &#9744;      |
 | Gnome a11y list   | https://mail.gnome.org/mailman/listinfo/gnome-accessibility-list   | &#9744;      |
-| Libre Graphics Meeeting                            | libre-graphics-meeting@lists.freedesktop.org.   | &#9744; 
+| Libre Graphics Meeeting                            | libre-graphics-meeting@lists.freedesktop.org   | &#9744; 
 
 incomplete - &#9744;
 
