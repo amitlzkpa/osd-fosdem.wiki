@@ -1,27 +1,22 @@
 | Group                                                       | Email                                   | Sent?        |
 | :-------------                                              | :----------:                            | -----------: |
-| Tor UX List                                                 | ux@lists.torproject.org                 | &#9745;      |
-| The Guardian Project List                                   | guardian-dev@lists.mayfirst.org         | &#9745;      |
-| Liberation Tech                                             | liberationtech@lists.stanford.edu       | &#9744;      |
-| Gimp UX List                                                | gimp-gui-list@gnome.org                 | &#9744;      |
-| VLC Developers for Android                                  | android@videolan.org                    | &#9744;      |
-| Whisper Systems (Signal and TextSecure developers)          | whispersystems@lists.riseup.net         | &#9744;      |
-| BCS-HCI                                                     | BCS-HCI@jiscmail.ac.uk                  | &#9744;      |
-| LibreOffice design                                          | design@global.libreoffice.org           | &#9744;      |
-| Firefox OS development                                      | dev-fxos@lists.mozilla.org              | &#9744;      |
-| OpenITP UX                                                  | ux@lists.openitp.org                    | &#9744;      |
-| London IA                                                   | london-ia@yahoogroups.com               | &#9744;      |
-| UK government digital public services design and research lists | Unfortunately not public :(         | &#9744;      
-|
-| Gnome desktop dev list   | https://mail.gnome.org/mailman/listinfo/desktop-devel-list                 | &#9745;      
-|
+| Tor UX List                                                 | ux@lists.torproject.org                 | &#9745;      
+| The Guardian Project List                                   | guardian-dev@lists.mayfirst.org         | &#9745;      
+| Liberation Tech                                             | liberationtech@lists.stanford.edu       | &#9744;      
+| Gimp UX List                                                | gimp-gui-list@gnome.org                 | &#9744;      
+| VLC Developers for Android                                  | android@videolan.org                    | &#9744;      
+| Whisper Systems (Signal and TextSecure developers)          | whispersystems@lists.riseup.net         | &#9744;      
+| BCS-HCI                                                     | BCS-HCI@jiscmail.ac.uk                  | &#9744;      
+| LibreOffice design                                          | design@global.libreoffice.org           | &#9744;      
+| Firefox OS development                                      | dev-fxos@lists.mozilla.org              | &#9744;      
+| OpenITP UX                                                  | ux@lists.openitp.org                    | &#9744;      
+| London IA                                                   | london-ia@yahoogroups.com               | &#9744;      
+| UK government digital public services design and research lists | Unfortunately not public :(         | &#9744;
+| Gnome desktop dev list | https://mail.gnome.org/mailman/listinfo/desktop-devel-list  | &#9745;
 | GIMP dev list   | https://mail.gnome.org/mailman/listinfo/gimp-gui-list                               | &#9744;      
-|
 | Gnome a11y list   | https://mail.gnome.org/mailman/listinfo/gnome-accessibility-list                  | &#9744;      
-|
 | Libre Graphics Meeeting                            | libre-graphics-meeting@lists.freedesktop.org   | &#9744; 
-|
-| Tails UX List                                      | tails-ux@boum.org                                | &#9745;|
+| Tails UX List                                      | tails-ux@boum.org                                | &#9745;
 
 incomplete - &#9744;
 complete - &#9745;
