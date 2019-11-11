@@ -1,7 +1,7 @@
 | Group                                                       | Email                                   | Sent?        |
 | :-------------                                              | :----------:                            | -----------: |
-| Tor UX List                                                 | ux@lists.torproject.org                 | &#9744;      |
-| The Guardian Project List                                   | guardian-dev@lists.mayfirst.org         | &#9744;      |
+| Tor UX List                                                 | ux@lists.torproject.org                 | &#9745;      |
+| The Guardian Project List                                   | guardian-dev@lists.mayfirst.org         | &#9745;      |
 | Liberation Tech                                             | liberationtech@lists.stanford.edu       | &#9744;      |
 | Gimp UX List                                                | gimp-gui-list@gnome.org                 | &#9744;      |
 | VLC Developers for Android                                  | android@videolan.org                    | &#9744;      |
