@@ -12,12 +12,13 @@
 | OpenITP UX                                                  | ux@lists.openitp.org                    | &#9744;      
 | London IA                                                   | london-ia@yahoogroups.com               | &#9744;      
 | UK government digital public services design and research lists | Unfortunately not public :(         | &#9744;
-| Gnome desktop dev list | https://mail.gnome.org/mailman/listinfo/desktop-devel-list  | &#9745;
+| Gnome desktop dev list    | https://mail.gnome.org/mailman/listinfo/desktop-devel-list                | &#9745;
 | GIMP dev list   | https://mail.gnome.org/mailman/listinfo/gimp-gui-list                               | &#9744;      
 | Gnome a11y list   | https://mail.gnome.org/mailman/listinfo/gnome-accessibility-list                  | &#9744;      
 | Libre Graphics Meeeting                            | libre-graphics-meeting@lists.freedesktop.org     | &#9744; 
 | Tails UX List                                      | tails-ux@boum.org                                | &#9745;
-| Open Source Publishing                             | miam@osp.kitchen                                 | &#9744;   
+| Open Source Publishing                             | miam@osp.kitchen                                 | &#9744;
+| Manufactura Independente                           | a@manufacturaindependente.org                    | &#9744;       
 
 incomplete - &#9744;
 complete - &#9745;
