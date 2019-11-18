@@ -39,12 +39,11 @@ Thank you.
 
 Hello,  
 I am Amit Nambiar and writing to you to ask your opinion for a submission on the ____ mailing list (____).  
-I became familiar with this list through the Open Source Design community who I believe have posted previously on this list.  
-We are community of designers and makers who are trying to bring design issues to the forefront in the open source development model.We host a devroom where designers and project managers get together and discuss design issues at Free and Open source Software Developers’ European Meeting (FOSDEM) which happens in Brussels every year.  
+I became familiar with this list through the [Open Source Design](https://opensourcedesign.net/events/2020/02/02/opensourcedesign-fosdem-2020) community who I believe have posted previously on this list.  
+We are community of designers and makers who are trying to bring design issues to the forefront in the open source development model.We host a devroom where designers and project managers get together and discuss design issues at [Free and Open source Software Developers’ European Meeting](https://fosdem.org/2020/about/) (FOSDEM) which happens in Brussels every year.  
 We have published our Call for Proposals for 2020 edition and are looking to spread the word.  The ____ mailing list looks like a place where people might be interested in this initiative. If it sounds good we would like to post a mail on the list with links to the CfP and see how it goes.  
 CfP Link: https://opensourcedesign.net/events/2020/02/02/opensourcedesign-fosdem-2020  
 Looking forward to hearing from you.  
 Thank you.  
-Amit Nambiar
 
 ---
