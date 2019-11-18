@@ -30,3 +30,7 @@ https://shaunagm.github.io/personal/pycon2015.html#/
 
 List of Academic Research on Usability in FOSS
 https://github.com/victoria-bondarchuk/List-of-Academic-Research-on-Usability-in-FOSS
+
+CfP Link:
+https://opensourcedesign.net/events/2020/02/02/opensourcedesign-fosdem-2020
+
