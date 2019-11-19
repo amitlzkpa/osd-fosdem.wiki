@@ -1,11 +1,11 @@
 | Group                                                       | Email                                   | Sent?        |
 | :-------------                                              | :----------:                            | -----------: |
-| Tor UX List                                                 | ux@lists.torproject.org                 | &#9745;      
-| The Guardian Project List                                   | guardian-dev@lists.mayfirst.org         | &#9745;      
-| Liberation Tech                                             | liberationtech@lists.stanford.edu       | req      
-| Gimp UX List                                                | gimp-gui-list@gnome.org                 | req      
-| VLC Developers for Android                                  | android@videolan.org                    | req      
-| Whisper Systems (Signal and TextSecure developers)          | whispersystems@lists.riseup.net         | err;      
+| Tor UX List                                                 | ux@lists.torproject.org                 | &#9745;      |
+| The Guardian Project List                                   | guardian-dev@lists.mayfirst.org         | &#9745;      |
+| Liberation Tech                                             | liberationtech@lists.stanford.edu       | &#9745;      |
+| Gimp UX List                                                | gimp-gui-list@gnome.org                 | req          |
+| VLC Developers for Android                                  | android@videolan.org                    | req          |
+| Whisper Systems (Signal and TextSecure developers)          | whispersystems@lists.riseup.net         | err;         |
 | BCS-HCI                                                     | BCS-HCI@jiscmail.ac.uk                  | &#9744;      
 | LibreOffice design                                          | design@global.libreoffice.org           | &#9744;      
 | Firefox OS development                                      | dev-fxos@lists.mozilla.org              | &#9744;      
