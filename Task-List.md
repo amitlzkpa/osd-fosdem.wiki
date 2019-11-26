@@ -1,9 +1,9 @@
-- [ ] Submit [**proposal**](https://submission.fosdem.org/devroom.php) for Developer Room on Fosdem.org | [example](https://github.com/opensourcedesign/events/issues/41#issuecomment-241662291) | [Deadline](https://submission.fosdem.org/devroom.php): 20 September
-- [ ] Submit proposal for Stand on Fosdem.org #52 | [Deadline](https://www.fosdem.org/2018/news/2017-09-03-call-for-participation/): 1 November
-- [ ] See accepted developer rooms **announcement** on Fosdem.org | [example](https://fosdem.org/2020/news/2019-10-01-accepted-developer-rooms/) | Deadline: 2 October
-- [ ] Create Fosdem 2020 [**event**](https://opensourcedesign.net/events/2020/02/02/opensourcedesign-fosdem-2020) on opensourcedesign.net | [example](http://opensourcedesign.net/events/2016/01/30/fosdem-2016) | Deadline: 12 October (Create event as soon as devroom is accepted)
-- [ ] Create Fosdem 2020 Call for Participation [**article**](https://opensourcedesign.net/events/2020/02/02/opensourcedesign-fosdem-2020) on opensourcedesign.net | [example](http://opensourcedesign.net/events/2016/01/30/opensourcedesign-fosdem-2016) |  Deadline: 12 October (Or as soon as devroom is accepted)
-  - [ ] Fix the dates for the track when they are announced
+- [x] Submit [**proposal**](https://submission.fosdem.org/devroom.php) for Developer Room on Fosdem.org | [example](https://github.com/opensourcedesign/events/issues/41#issuecomment-241662291) | [Deadline](https://submission.fosdem.org/devroom.php): 20 September
+- [x] Submit proposal for Stand on Fosdem.org #52 | [Deadline](https://www.fosdem.org/2018/news/2017-09-03-call-for-participation/): 1 November
+- [x] See accepted developer rooms **announcement** on Fosdem.org | [example](https://fosdem.org/2020/news/2019-10-01-accepted-developer-rooms/) | Deadline: 2 October
+- [x] Create Fosdem 2020 [**event**](https://opensourcedesign.net/events/2020/02/02/opensourcedesign-fosdem-2020) on opensourcedesign.net | [example](http://opensourcedesign.net/events/2016/01/30/fosdem-2016) | Deadline: 12 October (Create event as soon as devroom is accepted)
+- [x] Create Fosdem 2020 Call for Participation [**article**](https://opensourcedesign.net/events/2020/02/02/opensourcedesign-fosdem-2020) on opensourcedesign.net | [example](http://opensourcedesign.net/events/2016/01/30/opensourcedesign-fosdem-2016) |  Deadline: 12 October (Or as soon as devroom is accepted)
+  - [x] Fix the dates for the track when they are announced
 - [ ] Manage the Fosdem 2020 [Call for Participation](https://penta.fosdem.org/search/event) step on Pentabarf | Deadline: 1 December (or earlier)
 - [ ] **Promote** the Call for Participation on Twitter and [mailinglists](https://github.com/amitlzkpa/osd-fosdem-2020/wiki/Mailing-Lists) | [example](https://twitter.com/belenpena/status/658997539757268992) | Deadline: 12 October (Or as soon as devroom is accepted)
 - [ ] [**Brainstorm**](https://discourse.opensourcedesign.net/t/fosdem-2020-brainstorming-thread/1319) on talks | [example](https://github.com/opensourcedesign/events/issues/30) | Deadline: 15 November (Or as soon as devroom is accepted)
