@@ -4,7 +4,7 @@
 - [x] Create Fosdem 2020 [**event**](https://opensourcedesign.net/events/2020/02/02/opensourcedesign-fosdem-2020) on opensourcedesign.net | [example](http://opensourcedesign.net/events/2016/01/30/fosdem-2016) | Deadline: 12 October (Create event as soon as devroom is accepted)
 - [x] Create Fosdem 2020 Call for Participation [**article**](https://opensourcedesign.net/events/2020/02/02/opensourcedesign-fosdem-2020) on opensourcedesign.net | [example](http://opensourcedesign.net/events/2016/01/30/opensourcedesign-fosdem-2016) |  Deadline: 12 October (Or as soon as devroom is accepted)
   - [x] Fix the dates for the track when they are announced
-- [ ] Manage the Fosdem 2020 [Call for Participation](https://penta.fosdem.org/search/event) step on Pentabarf | Deadline: 1 December (or earlier)
+- [x] Manage the Fosdem 2020 [Call for Participation](https://penta.fosdem.org/search/event) step on Pentabarf | Deadline: 1 December (or earlier)
 - [ ] **Promote** the Call for Participation on Twitter and [mailinglists](https://github.com/amitlzkpa/osd-fosdem-2020/wiki/Mailing-Lists) | [example](https://twitter.com/belenpena/status/658997539757268992) | Deadline: 1 December
 - [ ] [**Brainstorm**](https://discourse.opensourcedesign.net/t/fosdem-2020-brainstorming-thread/1319) on talks | [example](https://github.com/opensourcedesign/events/issues/30) | Deadline: 10 December
 - [ ] Create the session proposals **review spreadsheet** | [example](https://docs.google.com/spreadsheets/d/1bj906jUu57e5fy6TokLcGv_GUL6CmgRbe6SEsTipy7Y/edit#gid=0) | Deadline: 5 December
