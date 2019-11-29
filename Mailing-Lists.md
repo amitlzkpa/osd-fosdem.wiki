@@ -19,7 +19,7 @@
 | Libre Graphics Meeeting                            | libre-graphics-meeting@lists.freedesktop.org     | &#9745; 
 | Tails UX List                                      | tails-ux@boum.org                                | &#9745;
 | Open Source Publishing                             | miam@osp.kitchen                                 | &#9745;
-| Manufactura Independente                           | a@manufacturaindependente.org                    | &#9744;       
+| Manufactura Independente                           | a@manufacturaindependente.org                    | &#9745;       
 
 incomplete - &#9744;
 complete - &#9745;
