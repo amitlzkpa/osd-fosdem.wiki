@@ -5,12 +5,12 @@
 - [x] Create Fosdem 2020 Call for Participation [**article**](https://opensourcedesign.net/events/2020/02/02/opensourcedesign-fosdem-2020) on opensourcedesign.net | [example](http://opensourcedesign.net/events/2016/01/30/opensourcedesign-fosdem-2016) |  Deadline: 12 October (Or as soon as devroom is accepted)
   - [x] Fix the dates for the track when they are announced
 - [x] Manage the Fosdem 2020 [Call for Participation](https://penta.fosdem.org/search/event) step on Pentabarf | Deadline: 1 December (or earlier)
-- [ ] **Promote** the Call for Participation on Twitter and [mailinglists](https://github.com/amitlzkpa/osd-fosdem-2020/wiki/Mailing-Lists) | [example](https://twitter.com/belenpena/status/658997539757268992) | Deadline: 1 December
-- [ ] [**Brainstorm**](https://discourse.opensourcedesign.net/t/fosdem-2020-brainstorming-thread/1319) on talks | [example](https://github.com/opensourcedesign/events/issues/30) | Deadline: 10 December
-- [ ] Create the session proposals **review spreadsheet** | [example](https://docs.google.com/spreadsheets/d/1bj906jUu57e5fy6TokLcGv_GUL6CmgRbe6SEsTipy7Y/edit#gid=0) | Deadline: 5 December
-- [ ] Send **review mail** to community members on mailinglist | [mail](https://github.com/opensourcedesign/events/issues/22#issuecomment-163378167): Session proposals for review - Open Source Design devroom | Deadline:  15 December (or earlier)
-- [ ] The acceptance / rejection **notifications** to speakers via pentabarf | Deadline: 15 December (or earlier)
-- [ ] Publish developer rooms **complete schedules** on Fosdem.org | [example](https://archive.fosdem.org/2016/schedule/track/open_source_design/) | Deadline: 15 December (or earlier)
+- [x] **Promote** the Call for Participation on Twitter and [mailinglists](https://github.com/amitlzkpa/osd-fosdem-2020/wiki/Mailing-Lists) | [example](https://twitter.com/belenpena/status/658997539757268992) | Deadline: 1 December
+- [x] [**Brainstorm**](https://discourse.opensourcedesign.net/t/fosdem-2020-brainstorming-thread/1319) on talks | [example](https://github.com/opensourcedesign/events/issues/30) | Deadline: 10 December
+- [x] Create the session proposals **review spreadsheet** | [example](https://docs.google.com/spreadsheets/d/1bj906jUu57e5fy6TokLcGv_GUL6CmgRbe6SEsTipy7Y/edit#gid=0) | Deadline: 5 December
+- [x] Send **review mail** to community members on mailinglist | [mail](https://github.com/opensourcedesign/events/issues/22#issuecomment-163378167): Session proposals for review - Open Source Design devroom | Deadline:  15 December (or earlier)
+- [x] The acceptance / rejection **notifications** to speakers via pentabarf | Deadline: 15 December (or earlier)
+- [x] Publish developer rooms **complete schedules** on Fosdem.org | [example](https://archive.fosdem.org/2016/schedule/track/open_source_design/) | Deadline: 15 December (or earlier)
 - [ ] Create **promotional** materials (stickers, banners) for opensourcedesign #43 | Deadline: 15 January
 - [ ] Organize the open source design **dinner** #62 | Deadline: INSERT-DATE
 - [ ] Handle the devroom logistics **videobox** | [example](https://github.com/FOSDEM/video) | Deadline: INSERT_DATE
