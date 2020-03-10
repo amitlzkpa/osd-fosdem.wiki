@@ -34,6 +34,18 @@ __UXBOX, the time for an open source online prototyping platform has arrived__
 UXBOX is an open source prototyping online platform based on SVG. The team shares the vision and the 2020 product roadmap, explaining the resources that are being committed. The talk goes over the history, has a running demo and invites participants for feedback.  
 https://fosdem.org/2020/schedule/event/uxbox_open_source_online_prototyping_platform/
 
+__Using biometric gadgets for express-tests in the UX/UI research__  
+Estimating the user’s physical and mental state with a set of special measuring devices can be helpful in detecting bottlenecks of the human-computer interaction. Contemporary consumer-grade gadgets targeted at fitness and entertainment are much more affordable and precise enough to be used in the UX/UI comparison. The talk highlights which devices are the most suitable ones for the research purposes in the open-source world (the ones having open-source and GNU/Linux frameworks to access biometric data).  
+https://fosdem.org/2020/schedule/event/using_biometric_gadgets_for_express_tests_in_ux_ui_research/
+
+__Beyond the Pile of Knobs: Usability and Design for Privacy, Security, Safety & Consent__  
+The talk shares examples of how we can design, centering the needs of the most vulnerable. It presents the problems, e.g. why the UX patterns that make consenting or refusing consent so difficult in practice and why open source security tools are often associated with bulky user interfaces and inaccessible jargon, and share findings from 5 years of working with projects in the Internet Freedom, Digital Rights, Media Justice, Translation, Training, Civic Tech and Development communities by the team at Simply Secure.  
+https://fosdem.org/2020/schedule/event/beyond_the_pile_of_knobs/
+
+__Jumpstarting your business with Odoo__  
+This talk describes the process of discovering the wonders of Odoo when the speaker got the project to write a book about it. His writing tools are Vim, Git, Asciidoctor-pdf and Inkscape. It describes both the technical as the organisational challenges during the writing process.  
+https://fosdem.org/2020/schedule/event/over_asciidoctor_and_generating_publishing_a_book/
+
 .
 .
 .
