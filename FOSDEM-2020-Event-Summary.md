@@ -26,6 +26,14 @@ __Accessibility in MuseScore__
 MuseScore is the world's most popular sheet music program. This presentation, shares the developing team's experience in making a popular open source program accessible to keyboard and screen reader control.  
 https://fosdem.org/2020/schedule/event/accessibility_in_musescore/
 
+__Gitflow Design__  
+Gitflow design is a git workflow for designers and design work meant to open up the benefits of git for designers. With this approach designers get to take advantage of a git features such as controlled access, review process, feedback system, version control files, preview changes in context with side-by-side diffs, detailed history of changes and more.  
+https://fosdem.org/2020/schedule/event/git_workflow_for_design_in_os_projects/
+
+__UXBOX, the time for an open source online prototyping platform has arrived__
+UXBOX is an open source prototyping online platform based on SVG. The team shares the vision and the 2020 product roadmap, explaining the resources that are being committed. The talk goes over the history, has a running demo and invites participants for feedback.  
+https://fosdem.org/2020/schedule/event/uxbox_open_source_online_prototyping_platform/
+
 .
 .
 .
