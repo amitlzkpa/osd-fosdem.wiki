@@ -46,9 +46,13 @@ __Jumpstarting your business with Odoo__
 This talk describes the process of discovering the wonders of Odoo when the speaker got the project to write a book about it. His writing tools are Vim, Git, Asciidoctor-pdf and Inkscape. It describes both the technical as the organisational challenges during the writing process.  
 https://fosdem.org/2020/schedule/event/over_asciidoctor_and_generating_publishing_a_book/
 
-.
-.
-.
+__File sharing & storage for human rights organizations__  
+Least Authority presents a design research project that looks at open source file storage and sharing solutions for human rights organizations. They present the project, the first phase of our research process, and outlook on next steps that involve adapting open source tools.  
+https://fosdem.org/2020/schedule/event/file_sharing_and_storage_for_human_rights_organizations/
+
+__Design contributions to OSS: Learnings from the Open Design project at Ushahidi__  
+Hear about how the team at Ushahidi tackle systemic problems with how to ‘open source’ a design effort and bring the community along with the ‘on-staff’. Their team has been piloting a series of design events on OSS crisis communication tool TenFour with partners Designit and Adobe. In this session, the speaker briefly covers the history of the project and the main problems attempted to solve. They present the learning and adaptions to their workshop framework and methodology that aims to engage design teams and individuals that are not yet 'on-board' with OSS as an ethos or movement.  
+https://fosdem.org/2020/schedule/event/design_contributions_to_oss/
 
 __Designing to change it all__  
 This talk showcases the SamenBeter project as example of how design is about much more then user interfaces. It is about designing processes, user interactions and designing the adaptation of the product itself. Check out how they started with designing the change they wanted before starting to think about a product and how it looks in practice.  
