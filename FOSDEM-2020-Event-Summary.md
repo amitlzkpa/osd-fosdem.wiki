@@ -35,28 +35,31 @@ UXBOX is an open source prototyping online platform based on SVG. The team share
 https://fosdem.org/2020/schedule/event/uxbox_open_source_online_prototyping_platform/
 
 __Using biometric gadgets for express-tests in the UX/UI research__  
-Estimating the user’s physical and mental state with a set of special measuring devices can be helpful in detecting bottlenecks of the human-computer interaction. Contemporary consumer-grade gadgets targeted at fitness and entertainment are much more affordable and precise enough to be used in the UX/UI comparison. The talk highlights which devices are the most suitable ones for the research purposes in the open-source world (the ones having open-source and GNU/Linux frameworks to access biometric data).  
+[Dmitriy Kostiuk](https://fosdem.org/2020/schedule/speaker/dmitriy_kostiuk/) shares with us his work on estimating the user’s physical and mental state with a set of special measuring devices which can be helpful in detecting bottlenecks of the human-computer interaction. Contemporary consumer-grade gadgets targeted at fitness and entertainment are much more affordable and precise enough to be used in the UX/UI comparison. The talk highlights which devices are the most suitable ones for the research purposes in the open-source world (the ones having open-source and GNU/Linux frameworks to access biometric data).  
 https://fosdem.org/2020/schedule/event/using_biometric_gadgets_for_express_tests_in_ux_ui_research/
 
 __Beyond the Pile of Knobs: Usability and Design for Privacy, Security, Safety & Consent__  
-The talk shares examples of how we can design, centering the needs of the most vulnerable. It presents the problems, e.g. why the UX patterns that make consenting or refusing consent so difficult in practice and why open source security tools are often associated with bulky user interfaces and inaccessible jargon, and share findings from 5 years of working with projects in the Internet Freedom, Digital Rights, Media Justice, Translation, Training, Civic Tech and Development communities by the team at Simply Secure.  
+[Georgia Bullen](https://fosdem.org/2020/schedule/speaker/georgia_bullen/) shares examples of how we can design, centering the needs of the most vulnerable. It presents the problems, e.g. why the UX patterns that make consenting or refusing consent so difficult in practice and why open source security tools are often associated with bulky user interfaces and inaccessible jargon, and share findings from 5 years of working with projects in the Internet Freedom, Digital Rights, Media Justice, Translation, Training, Civic Tech and Development communities by the team at Simply Secure.  
 https://fosdem.org/2020/schedule/event/beyond_the_pile_of_knobs/
 
 __Jumpstarting your business with Odoo__  
-This talk describes the process of discovering the wonders of Odoo when the speaker got the project to write a book about it. His writing tools are Vim, Git, Asciidoctor-pdf and Inkscape. It describes both the technical as the organisational challenges during the writing process.  
+[Jeroen Baten](https://fosdem.org/2020/schedule/speaker/jeroen_baten/) describes the process of discovering the wonders of Odoo when he got the project to write a book about it. His writing tools are Vim, Git, Asciidoctor-pdf and Inkscape. It describes both the technical as the organisational challenges during the writing process.  
 https://fosdem.org/2020/schedule/event/over_asciidoctor_and_generating_publishing_a_book/
 
 __File sharing & storage for human rights organizations__  
-Least Authority presents a design research project that looks at open source file storage and sharing solutions for human rights organizations. They present the project, the first phase of our research process, and outlook on next steps that involve adapting open source tools.  
+[Allon Bar](https://fosdem.org/2020/schedule/speaker/allon_bar/) and [Abigail Garner
+](https://fosdem.org/2020/schedule/speaker/abigail_garner/) from Least Authority presents a design research project that looks at open source file storage and sharing solutions for human rights organizations. They present the project, the first phase of our research process, and outlook on next steps that involve adapting open source tools.  
 https://fosdem.org/2020/schedule/event/file_sharing_and_storage_for_human_rights_organizations/
 
 __Design contributions to OSS: Learnings from the Open Design project at Ushahidi__  
-Hear about how the team at Ushahidi tackle systemic problems with how to ‘open source’ a design effort and bring the community along with the ‘on-staff’. Their team has been piloting a series of design events on OSS crisis communication tool TenFour with partners Designit and Adobe. In this session, the speaker briefly covers the history of the project and the main problems attempted to solve. They present the learning and adaptions to their workshop framework and methodology that aims to engage design teams and individuals that are not yet 'on-board' with OSS as an ethos or movement.  
+Hear [Eriol Fox](https://fosdem.org/2020/schedule/speaker/eriol_fox/) about how the team at Ushahidi tackle systemic problems with how to ‘open source’ a design effort and bring the community along with the ‘on-staff’. Their team has been piloting a series of design events on OSS crisis communication tool TenFour with partners Designit and Adobe. In this session, the speaker briefly covers the history of the project and the main problems attempted to solve. They present the learning and adaptions to their workshop framework and methodology that aims to engage design teams and individuals that are not yet 'on-board' with OSS as an ethos or movement.  
 https://fosdem.org/2020/schedule/event/design_contributions_to_oss/
 
 __Designing to change it all__  
-This talk showcases the SamenBeter project as example of how design is about much more then user interfaces. It is about designing processes, user interactions and designing the adaptation of the product itself. Check out how they started with designing the change they wanted before starting to think about a product and how it looks in practice.  
+[Winfried Tilanus](https://fosdem.org/2020/schedule/speaker/winfried_tilanus/) showcases the SamenBeter project as example of how design is about much more then user interfaces. It is about designing processes, user interactions and designing the adaptation of the product itself. Check out how they started with designing the change they wanted before starting to think about a product and how it looks in practice.  
 https://fosdem.org/2020/schedule/event/designing_to_change_it_all/
+
+The day ended with our tradition of opening up the stage for anyone who wants to talk about their project in short 5 minute pitches.  
 
 The talk selections happened through public voting and we were enthused to see the crowd flowing through our devroom.
 You can catch-up on the presentations if you missed them and the conversations are still alive on our [forum](https://discourse.opensourcedesign.net/).
