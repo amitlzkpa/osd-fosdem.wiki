@@ -7,27 +7,27 @@ Like all years we had a great variety of speakers discussing a wide range of top
 You can find a full-list below and make sure to check out the links to learn more about the talks and speakers.
 
 __Open Source design - Africa__  
-Open Source Community Africa (O.S.C.A) is a movement promoting the open source culture within and across Africa. It aims to bridge the diversity gap of the open source culture through advocacy because of potential and great energy coming from the continent.  
+[Peace Ojemeh](https://fosdem.org/2020/schedule/speaker/peace_ojemeh/) talks about the Open Source Community Africa (O.S.C.A) movement promoting the open source culture within and across Africa. It aims to bridge the diversity gap of the open source culture through advocacy because of potential and great energy coming from the continent.  
 https://fosdem.org/2020/schedule/event/open_source_design_africa/
 
 __What are we talking about when we say "open design"?__  
-This talk proposes an exercise in labeling. present terms and try to define their scope in the hopes of improving the ways in which open design can be explained to others.  
+[Manufactura Independente](https://fosdem.org/2020/schedule/speaker/manufactura_independente/) presents an exercise in labeling, presenting terms and trying to define their scope in the hopes of improving the ways in which open design can be explained to others.  
 https://fosdem.org/2020/schedule/event/what_are_we_talking_about_when_we_say_open_design/
 
 __Some Excerpts from the Theory of Design in Architecture__  
-This talk discusses some theories from architectural discourse which attempt to solve problems requiring critical and creative thinking. The talk sheds light on some interesting examples of design challenges architects and planners have dealt with.  
+[Amit Nambiar](https://fosdem.org/2020/schedule/speaker/amit_nambiar/) talk discusses some theories from architectural discourse which attempt to solve problems requiring critical and creative thinking. The talk sheds light on some interesting examples of design challenges architects and planners have dealt with.  
 https://fosdem.org/2020/schedule/event/some_excerpts_from_theory_of_design_in_architecture/
 
 __UI/UX Tips & Tricks for developers__  
-Some general UI/UX tips & tricks that will help you design better. Everyone should know the basic principles and patterns of design, and once you understand them you will naturally integrate them in your work.  
+[Ecaterina Moraru](https://fosdem.org/2020/schedule/speaker/ecaterina_moraru/) shows us some general UI/UX tips & tricks that will help you design better. Everyone should know the basic principles and patterns of design, and once you understand them you will naturally integrate them in your work.  
 https://fosdem.org/2020/schedule/event/ui_ux_trips_and_tricks_for_developers/
 
 __Accessibility in MuseScore__  
-MuseScore is the world's most popular sheet music program. This presentation, shares the developing team's experience in making a popular open source program accessible to keyboard and screen reader control.  
+[Peter Jonas](https://fosdem.org/2020/schedule/speaker/peter_jonas/) and [Marc Sabatella](https://fosdem.org/2020/schedule/speaker/marc_sabatella/) from MuseScore, share the developing team's experience in making a popular open source program accessible to keyboard and screen reader control. MuseScore is the world's most popular sheet music program used by millions of musicians around the world, including many who are blind, partially sighted, or who struggle to use a traditional mouse-based interface.  
 https://fosdem.org/2020/schedule/event/accessibility_in_musescore/
 
 __Gitflow Design__  
-Gitflow design is a git workflow for designers and design work meant to open up the benefits of git for designers. With this approach designers get to take advantage of a git features such as controlled access, review process, feedback system, version control files, preview changes in context with side-by-side diffs, detailed history of changes and more.  
+[Diogo Sergio](https://fosdem.org/2020/schedule/speaker/diogo_sergio/) shares with us Gitflow - a git workflow for designers and design work meant to open up the benefits of git for designers. With this approach designers get to take advantage of a git features such as controlled access, review process, feedback system, version control files, preview changes in context with side-by-side diffs, detailed history of changes and more.  
 https://fosdem.org/2020/schedule/event/git_workflow_for_design_in_os_projects/
 
 __UXBOX, the time for an open source online prototyping platform has arrived__
