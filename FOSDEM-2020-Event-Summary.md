@@ -23,7 +23,7 @@ __UI/UX Tips & Tricks for developers__
 https://fosdem.org/2020/schedule/event/ui_ux_trips_and_tricks_for_developers/
 
 __Accessibility in MuseScore__  
-[Peter Jonas](https://fosdem.org/2020/schedule/speaker/peter_jonas/) and [Marc Sabatella](https://fosdem.org/2020/schedule/speaker/marc_sabatella/) from MuseScore, share the developing team's experience in making a popular open source program accessible to keyboard and screen reader control. MuseScore is the world's most popular sheet music program used by millions of musicians around the world, including many who are blind, partially sighted, or who struggle to use a traditional mouse-based interface.  
+[Peter Jonas](https://fosdem.org/2020/schedule/speaker/peter_jonas/) and [Marc Sabatella](https://fosdem.org/2020/schedule/speaker/marc_sabatella/) from MuseScore share the developing team's experience in making a popular open source program accessible to keyboard and screen reader control. MuseScore is the world's most popular sheet music program used by millions of musicians around the world, including many who are blind, partially sighted, or who struggle to use a traditional mouse-based interface.  
 https://fosdem.org/2020/schedule/event/accessibility_in_musescore/
 
 __Gitflow Design__  
@@ -31,7 +31,7 @@ __Gitflow Design__
 https://fosdem.org/2020/schedule/event/git_workflow_for_design_in_os_projects/
 
 __UXBOX, the time for an open source online prototyping platform has arrived__
-UXBOX is an open source prototyping online platform based on SVG. The team shares the vision and the 2020 product roadmap, explaining the resources that are being committed. The talk goes over the history, has a running demo and invites participants for feedback.  
+[Pablo Ruiz-Múzquiz](https://fosdem.org/2020/schedule/speaker/pablo_ruiz_muzquiz/) shows us UXBOX - an open source prototyping online platform based on SVG. The team shares the vision and the 2020 product roadmap, explaining the resources that are being committed. The talk goes over the history, has a running demo and invites participants for feedback.  
 https://fosdem.org/2020/schedule/event/uxbox_open_source_online_prototyping_platform/
 
 __Using biometric gadgets for express-tests in the UX/UI research__  
@@ -39,7 +39,7 @@ __Using biometric gadgets for express-tests in the UX/UI research__
 https://fosdem.org/2020/schedule/event/using_biometric_gadgets_for_express_tests_in_ux_ui_research/
 
 __Beyond the Pile of Knobs: Usability and Design for Privacy, Security, Safety & Consent__  
-[Georgia Bullen](https://fosdem.org/2020/schedule/speaker/georgia_bullen/) shares examples of how we can design, centering the needs of the most vulnerable. It presents the problems, e.g. why the UX patterns that make consenting or refusing consent so difficult in practice and why open source security tools are often associated with bulky user interfaces and inaccessible jargon, and share findings from 5 years of working with projects in the Internet Freedom, Digital Rights, Media Justice, Translation, Training, Civic Tech and Development communities by the team at Simply Secure.  
+[Georgia Bullen](https://fosdem.org/2020/schedule/speaker/georgia_bullen/) from Simply Secure shares examples of how we can design, centering the needs of the most vulnerable. The talk presents the problems, e.g. why the UX patterns that make consenting or refusing consent so difficult in practice and why open source security tools are often associated with bulky user interfaces and inaccessible jargon, and share findings from years of working with projects in the Internet Freedom, Digital Rights, Media Justice, Translation, Training, Civic Tech and Development communities.  
 https://fosdem.org/2020/schedule/event/beyond_the_pile_of_knobs/
 
 __Jumpstarting your business with Odoo__  
