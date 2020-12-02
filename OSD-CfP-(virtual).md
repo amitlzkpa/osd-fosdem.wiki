@@ -1,11 +1,3 @@
-The FOSDEM website has been updated with dates for 6th and 7th Feb. 
-@ei8fdb I think we're still coordinating about OSD devroom being split between Saturday and Sunday. How do you think we should progress with that for the cfP. I've taken a stab at it below. Please update as you find appropriate.
-
-
-CfP Draft
-
----
-
 [FOSDEM](https://fosdem.org) is the Free and Open source Software Developers’ European Meeting, a free and non-commercial two-day weekend event that offers all open source contributors a place to meet, share ideas, learn and collaborate.
 
 After 6 successful years we will host another design devroom at FOSDEM 2021 (virtually)!
