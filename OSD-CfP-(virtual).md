@@ -2,11 +2,9 @@
 
 After 6 successful years we will host another design devroom at FOSDEM 2021 (virtually)!
 
-The Open Source Design devroom will take place online __first weekend of February 2021__.
+The Open Source Design devroom will take place online __first weekend of February 2021 (6th and 7th)__.
 
-There will be talks about design work on free, libre and open source projects.
-
-We invite you to send in your submissions about design work on free, libre and open source projects.
+There will be talks about design work on free, libre and open source projects. We invite you to send in your submissions about design work on free, libre and open source projects.
 
 We mean ‘design’ in the broadest sense: user research, interface and interaction design, information architecture, visual design, typography, illustration, iconography, spatial, accessibility (and anything you can think of) – all in the context of open source projects, which we believe introduces unique challenges.
 
@@ -47,13 +45,13 @@ Proposal submission deadline: 26th December 2020
 Video submission deadline: 9th January 2021
 
 ## How to submit
-All submissions are made in the Pentabarf event planning tool 4 at [https://penta.fosdem.org/submission/FOSDEM21/](https://penta.fosdem.org/submission/FOSDEM21/)
+All submissions are made in the Pentabarf event planning tool at:   [https://penta.fosdem.org/submission/FOSDEM21/](https://penta.fosdem.org/submission/FOSDEM21/)
 
 When submitting your talk in Pentabarf, when asked for the ‘Track’, you must select the ‘Open source design devroom’.
 
 If you already have a Pentabarf account from a previous year, *please reuse it*: create an account only if you don’t have one from a previous year.
 
-If you have any issues with Pentabarf, do not despair: contact [amit.lzkpa@gmail.com](amit.lzkpa@gmail.com)
+If you have any issues with Pentabarf, do not despair, please contact the devroom manager.
 
 ## Open Source Design
 The Open Source Design Devroom is co-ordinated by the Open Source Design community.
