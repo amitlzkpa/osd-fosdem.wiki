@@ -1,10 +1,18 @@
+The FOSDEM website has been updated with dates for 6th and 7th Feb. 
+@ei8fdb I think we're still coordinating about OSD devroom being split between Saturday and Sunday. How do you think we should progress with that for the cfP. I've taken a stab at it below. Please update as you find appropriate.
+
+
+CfP Draft
+
+---
+
 [FOSDEM](https://fosdem.org) is the Free and Open source Software Developers’ European Meeting, a free and non-commercial two-day weekend event that offers all open source contributors a place to meet, share ideas, learn and collaborate.
 
 After 6 successful years we will host another design devroom at FOSDEM 2021 (virtually)!
 
-The Open Source Design devroom will take place on __Sunday, February 7th__ online.
+The Open Source Design devroom will take place online __first weekend of February 2021__.
 
-This will be a full day of talks about design work on free, libre and open source projects.
+There will be talks about design work on free, libre and open source projects.
 
 We invite you to send in your submissions about design work on free, libre and open source projects.
 
@@ -24,9 +32,9 @@ In the past we’ve had talks about getting designers involved in open source, a
 
 If you’re interested in seeing all previous talks, have a look at the schedule, and videos for previous years (links below).
 
-Talk submission details:
+## Talk submission details
 - The reference time will be [Brussels local lime (CET)](https://www.timeanddate.com/worldclock/belgium/brussels).
-- Talks will be pre-recorded in advance, and streamed during the event.
+- Talks will be pre-recorded in advance, and streamed during the event. Speakers would be responsible for recording their talks.
 - Q/A session will be take live.
 - A facility will be provided for people watching to chat between themselves.
 - A facility will be provided for people watching to submit questions.
@@ -35,13 +43,16 @@ For accepted talks:
 - The deadline for uploading talk videos is expected to be in the first two weeks of January.
 - The talk will be reviewed to ensure it has the required quality.
 - During the stream of the talk, the speaker must be available online for the Q/A session.
+- Final timeslot will be coordinated with speakers after all talks have been finalized.
 
 By submitting a proposal you consent to be recorded and agree to license the content of your talk under a Creative Commons (CC-BY) license.
 
 ## What and how to submit
 Submission format: 20-minute presentations
 
-Submission deadline: 26th December 2020
+Proposal submission deadline: 26th December 2020
+
+Video submission deadline: 9th January 2021
 
 ## How to submit
 All submissions are made in the Pentabarf event planning tool 4 at [https://penta.fosdem.org/submission/FOSDEM21/](https://penta.fosdem.org/submission/FOSDEM21/)
